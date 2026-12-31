@@ -458,8 +458,8 @@ class Smart24:
                  'i4': '<i',
                  'i2': '<h',
                  # ASCII integers
-                 'c0': ('S12', np.int),
-                 'c#': ('S12', np.int),
+                 'c0': ('S12', np.int64),
+                 'c#': ('S12', np.int64),
                  # Big-endian floating point
                  't4': '>f',
                  't8': '>d',
